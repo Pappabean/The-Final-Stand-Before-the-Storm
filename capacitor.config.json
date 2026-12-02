@@ -1,0 +1,8 @@
+{
+  "appId": "com.nrsvuereader.app",
+  "appName": "NRSVue Reader",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
